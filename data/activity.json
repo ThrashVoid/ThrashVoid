@@ -1,6 +1,6 @@
 {
   "login": "ThrashVoid",
-  "capturedAt": "2026-12-24T07:28:56.769150+00:00",
+  "capturedAt": "2026-12-25T07:42:20.062771+00:00",
   "source": "GitHub public contribution calendar",
   "days": [
     {
@@ -1477,6 +1477,10 @@
     },
     {
       "date": "2026-12-24",
+      "contributionCount": 0
+    },
+    {
+      "date": "2026-12-25",
       "contributionCount": 0
     }
   ]
